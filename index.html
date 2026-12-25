@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ziyan Akrami | Software Development &amp; AI</title>
+    <meta
+      name="description"
+      content="Portfolio of Ziyan Akrami, a final-year BCA student and aspiring software developer focused on web development, programming, and AI opportunities."
+    />
+    <meta name="author" content="Ziyan Akrami" />
+    <meta
+      name="keywords"
+      content="Ziyan Akrami, BCA Student, Software Development, Web Development, AI Trainer, AI Evaluation, Portfolio, Bhatkal, Karnataka, India"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ziyan Akrami" />
+    <meta property="og:title" content="Ziyan Akrami | Software Development &amp; AI" />
+    <meta
+      property="og:description"
+      content="Portfolio of Ziyan Akrami, a final-year BCA student and aspiring software developer focused on web development, programming, and AI opportunities."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ziyan Akrami | Software Development &amp; AI" />
+    <meta
+      name="twitter:description"
+      content="Final-year BCA student building skills in web development, C++, Python, and artificial intelligence, with two years of retail operations experience."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#09090b" id="theme-color-meta" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('za-theme');
+          var theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
+          var root = document.documentElement;
+          root.classList.toggle('dark', theme === 'dark');
+          root.style.colorScheme = theme;
+          var meta = document.getElementById('theme-color-meta');
+          if (meta) {
+            meta.setAttribute('content', theme === 'dark' ? '#09090b' : '#fafafa');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ziyan Akrami",
+        "email": "mailto:ziyan.a.k456@gmail.com",
+        "jobTitle": "Final-Year BCA Student & Aspiring Software Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bhatkal",
+          "addressRegion": "Karnataka",
+          "addressCountry": "IN"
+        },
+        "alumniOf": {
+          "@type": "EducationalOrganization",
+          "name": "Anjuman Institute of Management and Computer Applications"
+        },
+        "knowsLanguage": ["English", "Hindi"],
+        "knowsAbout": [
+          "Web Development",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "C++",
+          "Data Structures and Algorithms",
+          "Python",
+          "Generative AI",
+          "Prompt Writing",
+          "AI Response Evaluation",
+          "Retail Operations Management"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 dark:bg-[#09090b] dark:text-zinc-100 antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
